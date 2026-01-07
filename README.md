@@ -1,6 +1,6 @@
 ## Crop-and-Prompt for Qwen-VL
 
->Code repository for [Crop-and-Prompt: Multi-Grained Prompting for Fine-Grained Visual-Language Understanding](https://ieeexplore.ieee.org/abstract/document/11182630), accepted by CAIBDA 2025.
+>Code repository for [Crop-and-Prompt: Multi-Grained Prompting for Fine-Grained Visual-Language Understanding](https://ieeexplore.ieee.org/abstract/document/11182630), accepted by CAIBDA 2025. This repo is adapted from the [Qwen-VL](https://github.com/QwenLM/Qwen-VL) repository.
 
 **Crop-and-Prompt** is a multi-image prompting method aiming at improving VLMs' performance on fine-grained perception tasks. It requires no pretraining or fine-tuning, and is portable on VLMs with support for multi-image inputs.
 
